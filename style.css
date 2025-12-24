@@ -1,0 +1,52 @@
+@font-face {
+    font-family: score;
+    src: url("fonts/Digital\ Dismay.otf");
+}
+
+.team{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: green;
+    text-align: center;
+    padding: 0px 0px 25px 0px;
+    border-radius: 10px;
+    color: white;
+    font-family: sans-serif;
+}
+
+#score1, #score2{
+    width: 100px;
+    height: 90px;
+    margin: -15px 0px 15px 0px;
+    background-color: black;
+    color: red;
+    font-family: score;
+    font-size: 450%;
+    padding: 5px 5px 0px 10px;
+    border-radius: 5px;
+}
+
+.pa{
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+
+}
+
+.playagain{
+       background-color: green;
+       border: 1px solid white;
+       border-radius: 3px;
+       padding: 5px 5px;
+       font-size: large ;
+}
+
+#btn{
+    background-color: green;
+    border: 1px solid white;
+    border-radius: 3px;
+    padding: 5px 5px;
+    font-family: score;
+    font-size: large ;
+}
+
